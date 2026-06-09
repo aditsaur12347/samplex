@@ -1,0 +1,32 @@
+[
+    {
+        "use_case_name": "gst-ai-classification_primary_camera_dsp_tflite_waylandsink_1",
+        "status": "NOT WORKING",
+        "error": "module 'os' has no attribute 'setsid'"
+    },
+    {
+        "use_case_name": "gst-ai-classification_primary_camera_dsp_tflite_filesink_2",
+        "status": "NOT WORKING",
+        "error": "module 'os' has no attribute 'setsid'"
+    },
+    {
+        "use_case_name": "gst-ai-classification_secondary_camera_dsp_tflite_waylandsink_3",
+        "status": "NOT WORKING",
+        "error": "module 'os' has no attribute 'setsid'"
+    },
+    {
+        "use_case_name": "gst-ai-classification_secondary_camera_dsp_tflite_filesink_4",
+        "status": "NOT WORKING",
+        "error": "module 'os' has no attribute 'setsid'"
+    },
+    {
+        "use_case_name": "gst-ai-classification_file_source_dsp_tflite_waylandsink_5",
+        "status": "NOT WORKING",
+        "error": "module 'os' has no attribute 'setsid'"
+    },
+    {
+        "use_case_name": "gst-ai-classification_file_source_dsp_tflite_filesink_6",
+        "status": "NOT WORKING",
+        "error": "module 'os' has no attribute 'setsid'"
+    }
+]
